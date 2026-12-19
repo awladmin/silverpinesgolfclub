@@ -129,8 +129,13 @@ export function Footer() {
             reserved. This is a fictional website.
           </p>
           <p className="text-xs text-white/30">
-            A template by{" "}
-            <a href="#" className="hover:text-white/50 transition-colors">
+            Website by{" "}
+            <a
+              href="https://www.alltrouser.digital"
+              target="_blank"
+              rel="noopener"
+              className="hover:text-white/50 transition-colors"
+            >
               All Trouser Digital
             </a>
           </p>
